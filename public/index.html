@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trinity Academy of Engineering | Futuristic Admission Portal</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-weight/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Space Particles Canvas -->
+    <canvas id="starsCanvas"></canvas>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                <span class="logo-text">TRINITY <span class="accent-text">ACADEMY</span></span>
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#hero" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About College</a></li>
+                <li class="nav-item"><a href="#courses" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="#placements" class="nav-link">Placements</a></li>
+                <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item nav-btn-mobile"><a href="#enquiry" class="btn btn-primary btn-sm">Apply Now</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#enquiry" class="btn btn-glow">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section scroll-reveal">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge-futuristic">Admissions Open 2026-27</div>
+                <h1 class="hero-title">
+                    Forge Your Destiny at <br>
+                    <span class="glowing-text">Trinity Academy</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Step into a next-generation engineering eco-system. Empowering thinkers, innovators, and leaders of tomorrow with AI-enhanced curricula and world-class placements.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#enquiry" class="btn btn-primary btn-lg">Apply Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#courses" class="btn btn-outline btn-lg">Explore Courses <i class="fa-solid fa-compass"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Admission Assist Portal Widget -->
+            <div class="hero-widget glass-card">
+                <div class="widget-header">
+                    <div class="pulse-indicator"></div>
+                    <span>ADMISSION PORTAL LIVE</span>
+                </div>
+                <div class="widget-body">
+                    <h3>Direct Enquiry Desk</h3>
+                    <p>Have quick questions about eligibility, scholarships, or hostels? Interact with our core intelligence system below.</p>
+                    <a href="#chatbot" class="btn btn-secondary btn-block">Launch AI Chatbot <i class="fa-solid fa-robot"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About the Academy</h2>
+                <div class="section-bar"></div>
+                <p class="section-desc">Pioneering standard-defining technical education with advanced digital labs, innovation hubs, and deep industry integration.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-wrapper">
+                    <!-- Glassmorphism frame for college image -->
+                    <div class="about-glass-frame">
+                        <img src="images/college.jpg" alt="Trinity Academy Campus" class="about-img">
+                    </div>
+                </div>
+                <div class="about-info">
+                    <h3 class="info-title">Shaping the Creators of the Future</h3>
+                    <p class="info-text">
+                        Located in Pune, Maharashtra, Trinity Academy of Engineering stands at the vanguard of modern technical learning. Approved by AICTE and affiliated with SPPU, we provide students with hands-on experimentation, computational engineering suites, and active research cells.
+                    </p>
+                    <div class="about-features">
+                        <div class="feat-card glass-card">
+                            <span class="feat-icon"><i class="fa-solid fa-microchip"></i></span>
+                            <div class="feat-content">
+                                <h4>Advanced IoT & Robotics Labs</h4>
+                                <p>Learn with modern cyber-physical setups, VR platforms, and supercomputing capabilities.</p>
+                            </div>
+                        </div>
+                        <div class="feat-card glass-card">
+                            <span class="feat-icon"><i class="fa-solid fa-building-columns"></i></span>
+                            <div class="feat-content">
+                                <h4>SPPU-Affiliated & Accredited</h4>
+                                <p>Standard-aligned, globally recognized academic structures with continuous assessment modules.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section courses-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Engineered Programs</h2>
+                <div class="section-bar"></div>
+                <p class="section-desc">Unlock specialized career tracks with undergraduate and postgraduate certifications aligned to next-gen industry requirements.</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- BTech -->
+                <div class="course-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="course-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3 class="course-name">B.Tech</h3>
+                    <p class="course-desc">Bachelor of Technology in CS, Mechanical, Civil, and Electronics. Heavy focus on design thinking & live prototyping.</p>
+                    <ul class="course-details">
+                        <li><i class="fa-regular fa-clock"></i> Duration: 4 Years</li>
+                        <li><i class="fa-solid fa-indian-rupee-sign"></i> Avg Fee: ₹95,000 / Yr</li>
+                        <li><i class="fa-solid fa-check"></i> Eligibility: 12th Sci / JEE / CET</li>
+                    </ul>
+                    <a href="#enquiry" class="btn btn-secondary btn-sm btn-block select-course-btn" data-course="BTech">Enquire Now</a>
+                </div>
+
+                <!-- BCA -->
+                <div class="course-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="course-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3 class="course-name">B.C.A.</h3>
+                    <p class="course-desc">Bachelor of Computer Applications. Structured coding, data science basics, and responsive web design training.</p>
+                    <ul class="course-details">
+                        <li><i class="fa-regular fa-clock"></i> Duration: 3 Years</li>
+                        <li><i class="fa-solid fa-indian-rupee-sign"></i> Avg Fee: ₹60,000 / Yr</li>
+                        <li><i class="fa-solid fa-check"></i> Eligibility: 12th Sci/Comm/Arts</li>
+                    </ul>
+                    <a href="#enquiry" class="btn btn-secondary btn-sm btn-block select-course-btn" data-course="BCA">Enquire Now</a>
+                </div>
+
+                <!-- MCA -->
+                <div class="course-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="course-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <h3 class="course-name">M.C.A.</h3>
+                    <p class="course-desc">Master of Computer Applications. Cloud computing, machine learning, systems architecture and DevOps specializations.</p>
+                    <ul class="course-details">
+                        <li><i class="fa-regular fa-clock"></i> Duration: 2 Years</li>
+                        <li><i class="fa-solid fa-indian-rupee-sign"></i> Avg Fee: ₹90,000 / Yr</li>
+                        <li><i class="fa-solid fa-check"></i> Eligibility: BCA/BSc/BCom + Math</li>
+                    </ul>
+                    <a href="#enquiry" class="btn btn-secondary btn-sm btn-block select-course-btn" data-course="MCA">Enquire Now</a>
+                </div>
+
+                <!-- MBA -->
+                <div class="course-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="course-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3 class="course-name">M.B.A.</h3>
+                    <p class="course-desc">Master of Business Administration. Tech-management focus covering digital marketing, fintech, and strategy execution.</p>
+                    <ul class="course-details">
+                        <li><i class="fa-regular fa-clock"></i> Duration: 2 Years</li>
+                        <li><i class="fa-solid fa-indian-rupee-sign"></i> Avg Fee: ₹1,20,000 / Yr</li>
+                        <li><i class="fa-solid fa-check"></i> Eligibility: Graduation + CAT/CET</li>
+                    </ul>
+                    <a href="#enquiry" class="btn btn-secondary btn-sm btn-block select-course-btn" data-course="MBA">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Placement Statistics Section -->
+    <section id="placements" class="section stats-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Placement Excellence</h2>
+                <div class="section-bar"></div>
+                <p class="section-desc">Leading tech giants and multinational conglomerates consistently source talent from our structured incubation cohorts.</p>
+            </div>
+
+            <!-- Glowing Metrics -->
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-percent"></i></div>
+                    <div class="stat-number" data-target="95">0%</div>
+                    <div class="stat-label">Consistent Placement Rate</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-label">LPA Highest Package</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                    <div class="stat-number" data-target="4.2">0</div>
+                    <div class="stat-label">LPA Average CTC</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <div class="stat-number" data-target="100">0+</div>
+                    <div class="stat-label">Recruiting Partners</div>
+                </div>
+            </div>
+
+            <!-- Recruiter Logo Carousel -->
+            <div class="recruiters-wrapper glass-card">
+                <h3 class="recruiters-title">Our Premium Recruiting Network</h3>
+                <div class="logo-slider">
+                    <div class="logo-track">
+                        <!-- Logos -->
+                        <div class="logo-item"><i class="fa-brands fa-microsoft"></i> Microsoft</div>
+                        <div class="logo-item"><i class="fa-brands fa-amazon"></i> Amazon</div>
+                        <div class="logo-item"><i class="fa-brands fa-google"></i> Google</div>
+                        <div class="logo-item"><span class="custom-logo">TCS</span></div>
+                        <div class="logo-item"><span class="custom-logo">Infosys</span></div>
+                        <div class="logo-item"><span class="custom-logo">Wipro</span></div>
+                        <div class="logo-item"><span class="custom-logo">Cognizant</span></div>
+                        <!-- Duplicated for Infinite Scroll -->
+                        <div class="logo-item"><i class="fa-brands fa-microsoft"></i> Microsoft</div>
+                        <div class="logo-item"><i class="fa-brands fa-amazon"></i> Amazon</div>
+                        <div class="logo-item"><i class="fa-brands fa-google"></i> Google</div>
+                        <div class="logo-item"><span class="custom-logo">TCS</span></div>
+                        <div class="logo-item"><span class="custom-logo">Infosys</span></div>
+                        <div class="logo-item"><span class="custom-logo">Wipro</span></div>
+                        <div class="logo-item"><span class="custom-logo">Cognizant</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Student Testimonials</h2>
+                <div class="section-bar"></div>
+                <p class="section-desc">Hear directly from our alumni who successfully translated their classroom learning into high-impact global roles.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="test-card glass-card">
+                    <span class="quote-icon"><i class="fa-solid fa-quote-left"></i></span>
+                    <p class="test-text">
+                        "The computational learning frameworks and hands-on training in cloud infrastructure at Trinity enabled me to clear my AWS architect certification and secure a placement at Amazon with a 10 LPA starter pack!"
+                    </p>
+                    <div class="test-user">
+                        <div class="user-avatar" style="background-image: linear-gradient(135deg, #7303c0, #ec38bc);">R</div>
+                        <div class="user-meta">
+                            <h4>Rohan Deshmukh</h4>
+                            <span class="user-role">B.Tech CS Alumni (Class of '24)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="test-card glass-card">
+                    <span class="quote-icon"><i class="fa-solid fa-quote-left"></i></span>
+                    <p class="test-text">
+                        "Enrolling in the BCA program was a turning point. The digital lab modules and hackathons helped me design my own full-stack applications. Graduating with multiple job offers from TCS and Capgemini was amazing."
+                    </p>
+                    <div class="test-user">
+                        <div class="user-avatar" style="background-image: linear-gradient(135deg, #00c6ff, #0072ff);">A</div>
+                        <div class="user-meta">
+                            <h4>Ananya Kulkarni</h4>
+                            <span class="user-role">BCA Graduate (Class of '25)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="test-card glass-card">
+                    <span class="quote-icon"><i class="fa-solid fa-quote-left"></i></span>
+                    <p class="test-text">
+                        "The MCA program curriculum was strictly aligned to what companies need: Docker, Kubernetes, and Core Java. The coding bootcamps and placement cell sessions set up mock interviews that built my confidence immensely."
+                    </p>
+                    <div class="test-user">
+                        <div class="user-avatar" style="background-image: linear-gradient(135deg, #f857a6, #ff5858);">S</div>
+                        <div class="user-meta">
+                            <h4>Sanket Joshi</h4>
+                            <span class="user-role">MCA Student (placed at Wipro)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Chatbot Section (Cognitive Agent) -->
+    <section id="chatbot" class="section chatbot-section scroll-reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">AI Admission Desk</h2>
+                <div class="section-bar"></div>
+                <p class="section-desc">Instantly query fees, document requirements, hostel facilities, and scholarship details through our cognitive agent.</p>
+            </div>
+
+            <div class="chatbot-container glass-card">
+                <!-- Sidebar FAQ -->
+                <div class="bot-sidebar">
+                    <div class="bot-sidebar-header">
+                        <i class="fa-solid fa-bolt"></i> Quick Queries
+                    </div>
+                    <div class="faq-list">
+                        <button class="faq-btn" data-query="What courses are available?"><i class="fa-regular fa-circle-question"></i> Available Courses</button>
+                        <button class="faq-btn" data-query="What is the fee structure?"><i class="fa-regular fa-circle-question"></i> Fee Structure</button>
+                        <button class="faq-btn" data-query="Is hostel facility available?"><i class="fa-regular fa-circle-question"></i> Hostel Facility</button>
+                        <button class="faq-btn" data-query="What documents are required for admission?"><i class="fa-regular fa-circle-question"></i> Documents Required</button>
+                        <button class="faq-btn" data-query="Are scholarships available for students?"><i class="fa-regular fa-circle-question"></i> Scholarships Info</button>
+                        <button class="faq-btn" data-query="What is the highest package offered?"><i class="fa-regular fa-circle-question"></i> Highest Package</button>
+                    </div>
+                </div>
+
+                <!-- Chat window -->
+                <div class="chat-window">
+                    <div class="chat-header">
+                        <div class="chat-header-info">
+                            <span class="bot-avatar"><i class="fa-solid fa-robot"></i></span>
+                            <div>
+                                <h4>Trinity AI Assistant</h4>
+                                <span class="bot-status"><span class="status-pulse"></span> Online</span>
+                            </div>
+                        </div>
+                        <div class="chat-header-actions">
+                            <button id="clearChatBtn" title="Clear Conversation"><i class="fa-solid fa-trash-can"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="chat-body" id="chatBody">
+                        <div class="message incoming">
+                            <span class="msg-sender-avatar"><i class="fa-solid fa-robot"></i></span>
+                            <div class="message-content">
+                                <p>Greetings! I am the Trinity Academy Assistant. How may I assist you today?</p>
+                                <span class="message-time">Just now</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-footer">
+                        <form id="chatForm">
+                            <input type="text" id="chatInput" placeholder="Type your query..." required autocomplete="off">
+                            <button type="submit" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Enquiry Form Section -->
+    <section id="enquiry" class="section enquiry-section scroll-reveal">
+        <div class="container">
+            <div class="enquiry-grid">
+                <!-- Info Grid Column -->
+                <div class="enquiry-info">
+                    <h2 class="enquiry-title">Begin Your <br><span class="accent-text">Transformation</span></h2>
+                    <p class="enquiry-desc">Fill out the official enquiry form. Our technical selection panel will review your record and get in touch with you within 24 hours.</p>
+                    
+                    <div class="contact-bullets">
+                        <div class="bullet-item">
+                            <span class="bullet-icon"><i class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <h5>Campus Location</h5>
+                                <p>Trinity Academy Campus, Kondhwa-Saswad Road, Pune, Maharashtra 411048</p>
+                            </div>
+                        </div>
+                        <div class="bullet-item">
+                            <span class="bullet-icon"><i class="fa-solid fa-phone"></i></span>
+                            <div>
+                                <h5>Admission Hotline</h5>
+                                <p>+91 9876543210 (Mon-Sat, 9AM-5PM)</p>
+                            </div>
+                        </div>
+                        <div class="bullet-item">
+                            <span class="bullet-icon"><i class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <h5>Direct Admissions Email</h5>
+                                <p>admissions@trinity.edu.in</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div id="contact" class="enquiry-form-container glass-card">
+                    <div class="form-header">
+                        <h3>Candidate Registration</h3>
+                        <p>Fill in authentic parameters for priority processing.</p>
+                    </div>
+
+                    <form id="enquiryForm" class="enquiry-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="formName" name="name" placeholder="Rohan Sharma" required>
+                            </div>
+                        </div>
+                        <div class="form-row split">
+                            <div class="form-group">
+                                <label for="formEmail">Email Address <span class="required">*</span></label>
+                                <input type="email" id="formEmail" name="email" placeholder="rohan@gmail.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formPhone">Contact Number <span class="required">*</span></label>
+                                <input type="tel" id="formPhone" name="phone" placeholder="9876543210" pattern="[0-9]{10}" title="Ten digit mobile number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formCourse">Program of Interest <span class="required">*</span></label>
+                                <select id="formCourse" name="course" required>
+                                    <option value="" disabled selected>Select Course...</option>
+                                    <option value="BTech">Bachelor of Technology (B.Tech)</option>
+                                    <option value="BCA">Bachelor of Computer Applications (B.C.A.)</option>
+                                    <option value="MCA">Master of Computer Applications (M.C.A.)</option>
+                                    <option value="MBA">Master of Business Administration (M.B.A.)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formMessage">Additional Details</label>
+                                <textarea id="formMessage" name="message" rows="4" placeholder="Any queries regarding scholarship, hostel, or eligibility..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-glow btn-block">Submit Application <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal-overlay">
+        <div class="modal-card glass-card">
+            <span class="modal-success-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <h2>Enquiry Registered</h2>
+            <p>Your registration parameters have been processed by our neural pipeline. An admissions counselor will contact you via email and phone shortly.</p>
+            <button id="closeModalBtn" class="btn btn-primary">Acknowledge</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                        <span class="logo-text">TRINITY <span class="accent-text">ACADEMY</span></span>
+                    </a>
+                    <p class="footer-about-text">Empowering students through technical leadership, state-of-the-art incubation, and verified outcome placement structures.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col links">
+                    <h3>Quick Portals</h3>
+                    <ul>
+                        <li><a href="#about">About Campus</a></li>
+                        <li><a href="#courses">Academic Courses</a></li>
+                        <li><a href="#placements">Placement Stats</a></li>
+                        <li><a href="#chatbot">Admissions Chatbot</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col links">
+                    <h3>Legal & Approvals</h3>
+                    <ul>
+                        <li><a href="#">AICTE Approval Cert</a></li>
+                        <li><a href="#">SPPU Affiliation</a></li>
+                        <li><a href="#">Anti-Ragging Act</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Trinity Academy of Engineering. All rights reserved. Powered by Advanced Cognitive Services.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chatbot Widget -->
+    <div id="floatingChatbot" class="floating-chatbot glass-card">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <span class="bot-avatar"><i class="fa-solid fa-robot"></i></span>
+                <div>
+                    <h4>Trinity AI Assistant</h4>
+                    <span class="bot-status"><span class="status-pulse"></span> Online</span>
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button id="clearFloatingChatBtn" title="Clear Conversation" style="background: transparent; border: none; color: var(--text-muted); cursor: pointer; font-size: 1.15rem; transition: color 0.3s; margin-right: 14px;"><i class="fa-solid fa-trash-can"></i></button>
+                <button id="closeFloatingChatBtn" title="Close Chat"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+
+        <!-- Horizontal Scrollable Quick Queries Chips -->
+        <div class="chat-chips-container">
+            <div class="chat-chips">
+                <button class="chip-btn" data-query="What courses are available?">🎓 Courses</button>
+                <button class="chip-btn" data-query="What is the fee structure?">💰 Fees</button>
+                <button class="chip-btn" data-query="Is hostel facility available?">🏠 Hostel</button>
+                <button class="chip-btn" data-query="What documents are required for admission?">📄 Documents</button>
+                <button class="chip-btn" data-query="Are scholarships available for students?">📜 Scholarships</button>
+                <button class="chip-btn" data-query="What is the highest package offered?">📈 Placements</button>
+            </div>
+        </div>
+
+        <div class="chat-body" id="floatingChatBody">
+            <div class="message incoming">
+                <span class="msg-sender-avatar"><i class="fa-solid fa-robot"></i></span>
+                <div class="message-content">
+                    <p>Greetings! I am the Trinity Academy Assistant. How may I assist you today?</p>
+                    <span class="message-time">Just now</span>
+                </div>
+            </div>
+        </div>
+        <div class="chat-footer">
+            <form id="floatingChatForm">
+                <input type="text" id="floatingChatInput" placeholder="Type your query..." required autocomplete="off">
+                <button type="submit" class="btn-send"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Chatbot Toggle FAB -->
+    <button id="chatbotFAB" class="chatbot-fab" aria-label="Open Chatbot">
+        <i class="fa-solid fa-comment-dots"></i>
+        <span class="fab-pulse"></span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
